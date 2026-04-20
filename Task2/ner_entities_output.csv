@@ -1,0 +1,41 @@
+paragraph_id,paragraph,entity,entity_type,score
+1,Barack Obama was born in Hawaii and served as President of the United States.,Barack Obama,PER,0.99935824
+1,Barack Obama was born in Hawaii and served as President of the United States.,Hawaii,LOC,0.99974495
+1,Barack Obama was born in Hawaii and served as President of the United States.,United States,LOC,0.9995161
+2,Google was founded in California and is one of the biggest technology companies in the world.,Google,ORG,0.997163
+2,Google was founded in California and is one of the biggest technology companies in the world.,California,LOC,0.9997044
+3,"Elon Musk is the CEO of Tesla and SpaceX, both based in the United States.",El,PER,0.9835714
+3,"Elon Musk is the CEO of Tesla and SpaceX, both based in the United States.",##on Musk,PER,0.9168057
+3,"Elon Musk is the CEO of Tesla and SpaceX, both based in the United States.",Tesla,ORG,0.99599355
+3,"Elon Musk is the CEO of Tesla and SpaceX, both based in the United States.",SpaceX,ORG,0.9991361
+3,"Elon Musk is the CEO of Tesla and SpaceX, both based in the United States.",United States,LOC,0.99945784
+4,Microsoft has its headquarters in Redmond and was founded by Bill Gates.,Microsoft,ORG,0.9987324
+4,Microsoft has its headquarters in Redmond and was founded by Bill Gates.,Redmond,LOC,0.9317601
+4,Microsoft has its headquarters in Redmond and was founded by Bill Gates.,Bill Gates,PER,0.9988562
+5,"Sundar Pichai leads Google, which has offices in London, New York, and Bangalore.",Sundar Pichai,PER,0.9874674
+5,"Sundar Pichai leads Google, which has offices in London, New York, and Bangalore.",Google,ORG,0.99913317
+5,"Sundar Pichai leads Google, which has offices in London, New York, and Bangalore.",London,LOC,0.99946433
+5,"Sundar Pichai leads Google, which has offices in London, New York, and Bangalore.",New York,LOC,0.99912727
+5,"Sundar Pichai leads Google, which has offices in London, New York, and Bangalore.",Bangalore,LOC,0.99921274
+6,"Apple was created by Steve Jobs, Steve Wozniak, and Ronald Wayne in Cupertino.",Apple,ORG,0.92567027
+6,"Apple was created by Steve Jobs, Steve Wozniak, and Ronald Wayne in Cupertino.",Steve Jobs,PER,0.9993252
+6,"Apple was created by Steve Jobs, Steve Wozniak, and Ronald Wayne in Cupertino.",Steve Wozniak,PER,0.9860684
+6,"Apple was created by Steve Jobs, Steve Wozniak, and Ronald Wayne in Cupertino.",Ronald Wayne,PER,0.9997719
+6,"Apple was created by Steve Jobs, Steve Wozniak, and Ronald Wayne in Cupertino.",Cupertino,LOC,0.9973801
+7,"The United Nations has offices in New York, Geneva, and Vienna.",United Nations,ORG,0.9994312
+7,"The United Nations has offices in New York, Geneva, and Vienna.",New York,LOC,0.9992323
+7,"The United Nations has offices in New York, Geneva, and Vienna.",Geneva,LOC,0.9989048
+7,"The United Nations has offices in New York, Geneva, and Vienna.",Vienna,LOC,0.99935764
+8,Amazon was founded by Jeff Bezos and is headquartered in Seattle.,Amazon,ORG,0.9981067
+8,Amazon was founded by Jeff Bezos and is headquartered in Seattle.,Jeff Bezos,PER,0.98804736
+8,Amazon was founded by Jeff Bezos and is headquartered in Seattle.,Seattle,LOC,0.9971259
+9,"Cristiano Ronaldo played for Manchester United, Juventus, and Real Madrid.",C,PER,0.9996105
+9,"Cristiano Ronaldo played for Manchester United, Juventus, and Real Madrid.",##rist,PER,0.9930356
+9,"Cristiano Ronaldo played for Manchester United, Juventus, and Real Madrid.",##iano Ronaldo,PER,0.8826979
+9,"Cristiano Ronaldo played for Manchester United, Juventus, and Real Madrid.",Manchester United,ORG,0.9991863
+9,"Cristiano Ronaldo played for Manchester United, Juventus, and Real Madrid.",Juventus,ORG,0.99936193
+9,"Cristiano Ronaldo played for Manchester United, Juventus, and Real Madrid.",Real Madrid,ORG,0.99924004
+10,The Eiffel Tower in Paris is one of the most famous landmarks in France.,Eiff,LOC,0.78737926
+10,The Eiffel Tower in Paris is one of the most famous landmarks in France.,##el Tower,LOC,0.9042244
+10,The Eiffel Tower in Paris is one of the most famous landmarks in France.,Paris,LOC,0.9997433
+10,The Eiffel Tower in Paris is one of the most famous landmarks in France.,France,LOC,0.9996625

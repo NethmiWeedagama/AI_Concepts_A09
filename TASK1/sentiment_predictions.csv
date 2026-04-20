@@ -1,0 +1,21 @@
+text,true_label,predicted_label,confidence_score
+"I absolutely loved this movie, it was fantastic.",POSITIVE,POSITIVE,0.9998831748962402
+The food was cold and tasted awful.,NEGATIVE,NEGATIVE,0.9996479749679565
+The service was excellent and very fast.,POSITIVE,POSITIVE,0.9998313188552856
+I am disappointed with the quality of this product.,NEGATIVE,NEGATIVE,0.9998024106025696
+This is the best phone I have ever used.,POSITIVE,POSITIVE,0.999725878238678
+The app keeps crashing and it is very frustrating.,NEGATIVE,NEGATIVE,0.9993650317192078
+"What a wonderful experience, I would recommend it to everyone.",POSITIVE,POSITIVE,0.9998688697814941
+The package arrived late and damaged.,NEGATIVE,NEGATIVE,0.9995883107185364
+I am very happy with my purchase.,POSITIVE,POSITIVE,0.9998694658279419
+This was a complete waste of money.,NEGATIVE,NEGATIVE,0.9997773766517639
+The hotel room was clean and comfortable.,POSITIVE,POSITIVE,0.9998373985290527
+The staff were rude and unhelpful.,NEGATIVE,NEGATIVE,0.9990466237068176
+I enjoyed every moment of the concert.,POSITIVE,POSITIVE,0.9998898506164551
+The internet connection is terrible here.,NEGATIVE,NEGATIVE,0.9992019534111023
+This book is inspiring and beautifully written.,POSITIVE,POSITIVE,0.9998840093612671
+I regret buying this item.,NEGATIVE,NEGATIVE,0.9979161620140076
+The customer support team solved my issue quickly.,POSITIVE,POSITIVE,0.5734949707984924
+The design looks cheap and unattractive.,NEGATIVE,NEGATIVE,0.9997761845588684
+I feel satisfied with the overall performance.,POSITIVE,POSITIVE,0.9995110034942627
+The experience was horrible and exhausting.,NEGATIVE,NEGATIVE,0.999687910079956

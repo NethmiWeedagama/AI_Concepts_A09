@@ -1,0 +1,9 @@
+
+Text Generation Observations
+============================
+
+1. Lower temperature values (e.g., 0.7) usually make the generated text more focused and predictable.
+2. Higher temperature values (e.g., 1.0 or 1.2) usually make the output more creative, but sometimes less coherent.
+3. Increasing max_length allows the model to generate longer continuations.
+4. Shorter max_length keeps outputs brief and easier to control.
+5. GPT-2 can generate fluent text, but some outputs may become repetitive or drift away from the original prompt.

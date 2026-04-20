@@ -1,0 +1,53 @@
+paragraph_id,entity,entity_type,confidence
+1,Elon Musk,Organization,0.8753
+1,NASA,Organization,0.9989
+1,Washington,Location,0.9995
+1,SpaceX,Organization,0.9992
+2,Sundar Pichai,Person,0.9969
+2,Google,Organization,0.9988
+2,California,Location,0.9996
+2,OpenAI,Organization,0.9974
+2,Stanford University,Organization,0.9988
+2,San Francisco,Location,0.9993
+3,Barack Obama,Person,0.9994
+3,Microsoft,Organization,0.9981
+3,Seattle,Location,0.9992
+3,United States,Location,0.9995
+3,University of Washington,Organization,0.9954
+4,United Nations,Organization,0.9993
+4,Malala Yousafzai,Person,0.9068
+4,New York City,Location,0.9995
+4,UNICEF,Organization,0.9982
+4,UNESCO,Organization,0.9993
+5,Lionel Messi,Person,0.9991
+5,Adidas,Organization,0.9947
+5,Paris,Location,0.9997
+5,Argentina,Location,0.9998
+5,Europe,Location,0.9998
+5,FIFA,Organization,0.9992
+5,PSG,Organization,0.999
+5,France,Location,0.9997
+6,Amazon,Organization,0.9991
+6,London,Location,0.9996
+6,Andy Jassy,Person,0.9993
+6,United Kingdom,Location,0.9995
+7,Tim Cook,Person,0.9998
+7,Apple,Organization,0.9994
+7,Cupertino,Location,0.9924
+7,BBC,Organization,0.9994
+7,The New York Times,Organization,0.9983
+7,Apple Park,Location,0.998
+8,World Health Organization,Organization,0.999
+8,Geneva,Location,0.9995
+9,Mark Zuckerberg,Person,0.9993
+9,San Francisco,Location,0.9994
+9,Meta,Organization,0.8553
+9,In,Organization,0.997
+9,##stagram,Organization,0.9387
+9,WhatsApp,Organization,0.9963
+10,Sa,Person,0.9997
+10,##ty,Person,0.7094
+10,##a Nadella,Person,0.7986
+10,Microsoft,Organization,0.9986
+10,Dubai,Location,0.9997
+10,World Economic Forum,Organization,0.9056

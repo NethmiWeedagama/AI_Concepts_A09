@@ -1,0 +1,9 @@
+
+Text Generation Observations - Run 2
+====================================
+
+1. Lower temperature gives more stable and predictable outputs.
+2. Higher temperature increases creativity but may reduce coherence.
+3. Increasing max_length generates longer responses.
+4. Longer outputs may include more detail but sometimes lose focus.
+5. GPT-2 generates fluent text but outputs can vary significantly.

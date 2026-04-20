@@ -1,0 +1,7 @@
+NER Summary - Run 2
+Model: dslim/bert-base-NER
+Total Paragraphs: 10
+Total Entities: 52
+Person: 10
+Organization: 25
+Location: 17
